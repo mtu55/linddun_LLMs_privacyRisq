@@ -1,0 +1,7 @@
+model,version,view,positive_class,TP,FP,FN,TN,precision,recall,F1,n,note
+claude,v1,not_applicable,expert NONE,,,,,,,,0,V1 has no explicit NONE outcome
+claude,v2,version_decided,expert NONE,17.0,1.0,0.0,35.0,0.9444444444444444,1.0,0.9714285714285714,53,
+claude,v2,common_decided,expert NONE,17.0,1.0,0.0,35.0,0.9444444444444444,1.0,0.9714285714285714,53,
+deepseek,v1,not_applicable,expert NONE,,,,,,,,0,V1 has no explicit NONE outcome
+deepseek,v2,version_decided,expert NONE,17.0,0.0,1.0,39.0,1.0,0.9444444444444444,0.9714285714285714,57,
+deepseek,v2,common_decided,expert NONE,17.0,0.0,1.0,39.0,1.0,0.9444444444444444,0.9714285714285714,57,

@@ -1,0 +1,9 @@
+model,version,view,eligible_n,available_n,valid_n,invalid_n,missing_n,abstentions,decided,coverage,abstention_rate,correct_exact,incorrect_exact,selective_risk,full_sample_error_rate,note,incorrect_fraction_of_eligible
+claude,v1,full_sample,100,100,100,0,0,,100,1.0,,48,52,,0.52,Exact-set error over all V1 outputs; V1 has no abstention outcome,
+claude,v2,full_sample,100,100,100,0,0,47.0,53,0.53,0.47,36,17,0.32075471698113206,,V2 selective risk is among decided; abstentions not counted as errors,0.17
+claude,v2,common_available,100,100,100,0,0,47.0,53,0.53,0.47,36,17,0.32075471698113206,,common IDs; n scored=100; common-decided conditional on V2 decision,0.17
+claude,v2,common_decided,100,100,100,0,0,47.0,53,0.53,0.47,36,17,,,common IDs; n scored=53; common-decided conditional on V2 decision,
+deepseek,v1,full_sample,100,100,100,0,0,,100,1.0,,51,49,,0.49,Exact-set error over all V1 outputs; V1 has no abstention outcome,
+deepseek,v2,full_sample,100,100,100,0,0,43.0,57,0.57,0.43,39,18,0.3157894736842105,,V2 selective risk is among decided; abstentions not counted as errors,0.18
+deepseek,v2,common_available,100,100,100,0,0,43.0,57,0.57,0.43,39,18,0.3157894736842105,,common IDs; n scored=100; common-decided conditional on V2 decision,0.18
+deepseek,v2,common_decided,100,100,100,0,0,43.0,57,0.57,0.43,39,18,,,common IDs; n scored=57; common-decided conditional on V2 decision,

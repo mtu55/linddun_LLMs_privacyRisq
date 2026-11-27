@@ -1,0 +1,7 @@
+warning
+claude_v1: out/main and versioned runs V1 label CSVs are byte-data-equivalent by incident labels; counted once
+deepseek_v1: out/main and versioned runs V1 label CSVs are byte-data-equivalent by incident labels; counted once
+"Older metrics.json records L=23, I=38; current expert CSV verifies L=22, I=39."
+"Older metrics.json records L=23, I=38; current expert CSV verifies L=22, I=39."
+V2 uses author-designated final labels.csv tables; manifests/errors are archived metadata and do not invalidate them.
+V1 duplicate CSV copies were verified identical and are counted as one shared V1 dataset.

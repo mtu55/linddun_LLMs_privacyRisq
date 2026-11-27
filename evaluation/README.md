@@ -25,14 +25,22 @@ The four scored conditions are:
 | `claude_v2` | `data/llm_run/runs/v2_two_step/main/claude/labels.csv` |
 | `deepseek_v2` | `data/llm_run/runs/v2_two_step/main/deepseek/labels.csv` |
 
-The versioned V2 files include the repository's `main/` run-mode directory. The corresponding V1 label files are read for descriptive counts and for the paired V1/V2 comparison. V1 is not evaluated as a standalone full-sample condition.
+The versioned V2 files include the repository's `main/` run-mode directory. The corresponding V1 label files are read for descriptive counts and for the paired V1/V2 comparison. V1 is not a condition of this runner; its standalone full-sample evaluation is provided by `set_metric_check.py`.
+
+## Supplementary checks
+
+Two further scripts reproduce results that the main runner does not write.
+
+`python evaluation/set_metric_check.py` writes `evaluation/results/set_metrics.csv` with primary macro-F1, all-seven macro-F1, micro-F1, mean per-incident Jaccard, and exact match for every condition, using the same `score()` function as `compare_versions.py`. It covers PrivacyRISQ and the V1 labels on all 100 incidents, V2 restricted to committed decisions, and V2 with `UNCERTAIN` scored as an empty prediction. Empty label sets are scored as all-negative for both PrivacyRISQ and V1, which makes the rule-based condition and V1 comparable on identical cases; two empty sets score as Jaccard 1 and as an exact match. That is a scoring convention, not an explicit `NONE` decision, and it is the reason exact match can rise while category-level agreement falls. The script prints PASS/FAIL against the values reported in the paper and exits non-zero on any mismatch.
+
+`python evaluation/v1_direction_checks.py` prints paired incident-level percentile bootstrap intervals (10,000 resamples, seed 20261020) for V1 against PrivacyRISQ and for V2 against V1, on the full sample and on common-decided subsets. Its archived output is `evaluation/results/v1_direction_checks.txt`; regenerate it with `python evaluation/v1_direction_checks.py > evaluation/results/v1_direction_checks.txt`.
 
 ## Decision rules implemented
 
 - **R1:** `expert` is the sole gold standard.
 - **R2:** Model `NONE` requires explicit `Outcome == "NONE"`; an empty label set does not imply `NONE`.
 - **R3:** The expert file has no `Outcome`; exactly 50 all-blank category rows are required and treated as expert `NONE`.
-- **R4:** Empty `privacyrisq` sets are not `NONE`; this condition contributes only to category-level EQ3.
+- **R4:** Empty `privacyrisq` sets are not `NONE`; in EQ3 this condition contributes only to category-level metrics. Set-level metrics for PrivacyRISQ under the all-negative convention are reported separately by `set_metric_check.py`.
 - **R5:** `Outcome == "UNCERTAIN"` is an exclusive abstention; the runner asserts it has no assigned categories.
 - **R6:** Expert `NONE` cases remain negative category examples in EQ3.
 - **R7:** EQ3 category and set metrics use the non-abstaining subset, with coverage reported alongside.
@@ -51,5 +59,8 @@ All outputs are written beneath `evaluation/results/`; each table is written as 
 - `eq3_aggregates.csv` / `.tex`: primary-subset macro-F1 (categories with at least five expert positives), all-seven macro-F1, micro-F1, mean per-incident Jaccard, exact match, and coverage. Model label/set metrics use non-abstaining incidents; expert NONE cases remain included. Random baseline means and simulation percentiles are also included.
 - `descriptives.csv` / `.tex`: positive-label counts/rates and empty-set counts for expert, PrivacyRISQ, Claude V2, DeepSeek V2, and the two V1 conditions. Explicit NONE count is reported separately where available. The PrivacyRISQ/expert `Nc` difference is shown as 58 versus 0.
 - `run_log.txt`: timestamp, Python/pandas/NumPy versions, input row counts, successful validation assertions, primary category subset, random seed, and simulation count.
+- `set_metrics.csv`: set-level and aggregate metrics for all conditions, including PrivacyRISQ and the V1 labels on all 100 incidents, written by `set_metric_check.py`.
+- `v1_direction_checks.txt`: archived console output of `v1_direction_checks.py`, containing the paired bootstrap intervals for V1 against PrivacyRISQ and for V2 against V1.
+- `v1_v2_*.csv`, `v1_v2_*.tex`, `v1_v2_summary.md`: V1/V2 version-specific aggregates, per-category scores, `NONE` detection counts, abstention and coverage tallies, paired changes, self-consistency checks, and compact LaTeX tables.
 
 All tables contain a `condition` column. Run the script again to overwrite outputs with the same metric results; the run timestamp in the audit log changes on each invocation.

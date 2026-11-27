@@ -1,0 +1,57 @@
+model,version,view,category,support,TP,FP,FN,precision,recall,F1,n_scored,coverage,note
+claude,v1,version_full_sample,L,22,2,6,20,0.25,0.09090909090909091,0.13333333333333333,100,1.0,V1 category labels; blank set is not NONE
+claude,v1,version_full_sample,I,39,36,4,3,0.9,0.9230769230769231,0.9113924050632911,100,1.0,V1 category labels; blank set is not NONE
+claude,v1,version_full_sample,Nr,2,1,0,1,1.0,0.5,0.6666666666666666,100,1.0,V1 category labels; blank set is not NONE
+claude,v1,version_full_sample,D,2,0,4,2,0.0,0.0,0.0,100,1.0,V1 category labels; blank set is not NONE
+claude,v1,version_full_sample,DD,45,44,16,1,0.7333333333333333,0.9777777777777777,0.8380952380952381,100,1.0,V1 category labels; blank set is not NONE
+claude,v1,version_full_sample,U,1,0,6,1,0.0,0.0,0.0,100,1.0,V1 category labels; blank set is not NONE
+claude,v1,version_full_sample,Nc,0,0,10,0,0.0,0.0,0.0,100,1.0,V1 category labels; blank set is not NONE
+claude,v2,decided_subset,L,13,1,0,12,1.0,0.07692307692307693,0.14285714285714285,53,0.53,V2 decided-subset/common-decided metrics conditional on coverage
+claude,v2,decided_subset,I,31,24,0,7,1.0,0.7741935483870968,0.8727272727272727,53,0.53,V2 decided-subset/common-decided metrics conditional on coverage
+claude,v2,decided_subset,Nr,2,0,0,2,0.0,0.0,0.0,53,0.53,V2 decided-subset/common-decided metrics conditional on coverage
+claude,v2,decided_subset,D,2,0,0,2,0.0,0.0,0.0,53,0.53,V2 decided-subset/common-decided metrics conditional on coverage
+claude,v2,decided_subset,DD,33,32,3,1,0.9142857142857143,0.9696969696969697,0.9411764705882353,53,0.53,V2 decided-subset/common-decided metrics conditional on coverage
+claude,v2,decided_subset,U,1,0,0,1,0.0,0.0,0.0,53,0.53,V2 decided-subset/common-decided metrics conditional on coverage
+claude,v2,decided_subset,Nc,0,0,0,0,0.0,0.0,0.0,53,0.53,V2 decided-subset/common-decided metrics conditional on coverage
+claude,v1,common_decided,L,13,1,5,12,0.16666666666666666,0.07692307692307693,0.10526315789473684,53,0.53,V1 category labels; blank set is not NONE
+claude,v1,common_decided,I,31,31,4,0,0.8857142857142857,1.0,0.9393939393939394,53,0.53,V1 category labels; blank set is not NONE
+claude,v1,common_decided,Nr,2,1,0,1,1.0,0.5,0.6666666666666666,53,0.53,V1 category labels; blank set is not NONE
+claude,v1,common_decided,D,2,0,3,2,0.0,0.0,0.0,53,0.53,V1 category labels; blank set is not NONE
+claude,v1,common_decided,DD,33,33,6,0,0.8461538461538461,1.0,0.9166666666666666,53,0.53,V1 category labels; blank set is not NONE
+claude,v1,common_decided,U,1,0,5,1,0.0,0.0,0.0,53,0.53,V1 category labels; blank set is not NONE
+claude,v1,common_decided,Nc,0,0,6,0,0.0,0.0,0.0,53,0.53,V1 category labels; blank set is not NONE
+claude,v2,common_decided,L,13,1,0,12,1.0,0.07692307692307693,0.14285714285714285,53,0.53,V2 decided-subset/common-decided metrics conditional on coverage
+claude,v2,common_decided,I,31,24,0,7,1.0,0.7741935483870968,0.8727272727272727,53,0.53,V2 decided-subset/common-decided metrics conditional on coverage
+claude,v2,common_decided,Nr,2,0,0,2,0.0,0.0,0.0,53,0.53,V2 decided-subset/common-decided metrics conditional on coverage
+claude,v2,common_decided,D,2,0,0,2,0.0,0.0,0.0,53,0.53,V2 decided-subset/common-decided metrics conditional on coverage
+claude,v2,common_decided,DD,33,32,3,1,0.9142857142857143,0.9696969696969697,0.9411764705882353,53,0.53,V2 decided-subset/common-decided metrics conditional on coverage
+claude,v2,common_decided,U,1,0,0,1,0.0,0.0,0.0,53,0.53,V2 decided-subset/common-decided metrics conditional on coverage
+claude,v2,common_decided,Nc,0,0,0,0,0.0,0.0,0.0,53,0.53,V2 decided-subset/common-decided metrics conditional on coverage
+deepseek,v1,version_full_sample,L,22,4,12,18,0.25,0.18181818181818182,0.21052631578947367,100,1.0,V1 category labels; blank set is not NONE
+deepseek,v1,version_full_sample,I,39,39,9,0,0.8125,1.0,0.896551724137931,100,1.0,V1 category labels; blank set is not NONE
+deepseek,v1,version_full_sample,Nr,2,0,2,2,0.0,0.0,0.0,100,1.0,V1 category labels; blank set is not NONE
+deepseek,v1,version_full_sample,D,2,0,3,2,0.0,0.0,0.0,100,1.0,V1 category labels; blank set is not NONE
+deepseek,v1,version_full_sample,DD,45,43,17,2,0.7166666666666667,0.9555555555555556,0.819047619047619,100,1.0,V1 category labels; blank set is not NONE
+deepseek,v1,version_full_sample,U,1,0,7,1,0.0,0.0,0.0,100,1.0,V1 category labels; blank set is not NONE
+deepseek,v1,version_full_sample,Nc,0,0,6,0,0.0,0.0,0.0,100,1.0,V1 category labels; blank set is not NONE
+deepseek,v2,decided_subset,L,15,3,1,12,0.75,0.2,0.3157894736842105,57,0.57,V2 decided-subset/common-decided metrics conditional on coverage
+deepseek,v2,decided_subset,I,33,29,0,4,1.0,0.8787878787878788,0.9354838709677419,57,0.57,V2 decided-subset/common-decided metrics conditional on coverage
+deepseek,v2,decided_subset,Nr,2,0,0,2,0.0,0.0,0.0,57,0.57,V2 decided-subset/common-decided metrics conditional on coverage
+deepseek,v2,decided_subset,D,2,0,2,2,0.0,0.0,0.0,57,0.57,V2 decided-subset/common-decided metrics conditional on coverage
+deepseek,v2,decided_subset,DD,35,34,4,1,0.8947368421052632,0.9714285714285714,0.9315068493150684,57,0.57,V2 decided-subset/common-decided metrics conditional on coverage
+deepseek,v2,decided_subset,U,1,0,0,1,0.0,0.0,0.0,57,0.57,V2 decided-subset/common-decided metrics conditional on coverage
+deepseek,v2,decided_subset,Nc,0,0,0,0,0.0,0.0,0.0,57,0.57,V2 decided-subset/common-decided metrics conditional on coverage
+deepseek,v1,common_decided,L,15,3,10,12,0.23076923076923078,0.2,0.21428571428571427,57,0.57,V1 category labels; blank set is not NONE
+deepseek,v1,common_decided,I,33,33,7,0,0.825,1.0,0.9041095890410958,57,0.57,V1 category labels; blank set is not NONE
+deepseek,v1,common_decided,Nr,2,0,1,2,0.0,0.0,0.0,57,0.57,V1 category labels; blank set is not NONE
+deepseek,v1,common_decided,D,2,0,3,2,0.0,0.0,0.0,57,0.57,V1 category labels; blank set is not NONE
+deepseek,v1,common_decided,DD,35,34,7,1,0.8292682926829268,0.9714285714285714,0.8947368421052632,57,0.57,V1 category labels; blank set is not NONE
+deepseek,v1,common_decided,U,1,0,5,1,0.0,0.0,0.0,57,0.57,V1 category labels; blank set is not NONE
+deepseek,v1,common_decided,Nc,0,0,6,0,0.0,0.0,0.0,57,0.57,V1 category labels; blank set is not NONE
+deepseek,v2,common_decided,L,15,3,1,12,0.75,0.2,0.3157894736842105,57,0.57,V2 decided-subset/common-decided metrics conditional on coverage
+deepseek,v2,common_decided,I,33,29,0,4,1.0,0.8787878787878788,0.9354838709677419,57,0.57,V2 decided-subset/common-decided metrics conditional on coverage
+deepseek,v2,common_decided,Nr,2,0,0,2,0.0,0.0,0.0,57,0.57,V2 decided-subset/common-decided metrics conditional on coverage
+deepseek,v2,common_decided,D,2,0,2,2,0.0,0.0,0.0,57,0.57,V2 decided-subset/common-decided metrics conditional on coverage
+deepseek,v2,common_decided,DD,35,34,4,1,0.8947368421052632,0.9714285714285714,0.9315068493150684,57,0.57,V2 decided-subset/common-decided metrics conditional on coverage
+deepseek,v2,common_decided,U,1,0,0,1,0.0,0.0,0.0,57,0.57,V2 decided-subset/common-decided metrics conditional on coverage
+deepseek,v2,common_decided,Nc,0,0,0,0,0.0,0.0,0.0,57,0.57,V2 decided-subset/common-decided metrics conditional on coverage
